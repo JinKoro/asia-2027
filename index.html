@@ -94,19 +94,15 @@ h2{font-size:clamp(30px,4.4vw,54px);line-height:1.08;margin:0 0 14px}
 .must{background:var(--gold);color:var(--ink);border-radius:14px;padding:14px 18px;margin-top:18px;font-size:15px}.must b{display:block;font-size:17px}.must a{color:var(--ink);font-weight:800}
 
 /* чеклист */
-.ckh{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:32px}.ckh button{background:none;border:0;padding:4px 0;font:600 15px Manrope,system-ui,sans-serif;color:#111;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.ckh{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:32px}
 .ckb{height:4px;background:#eee;border-radius:4px;overflow:hidden;margin:8px 0 36px}.ckb i{display:block;height:100%;width:0;background:#111;transition:width .2s}
 .ck{columns:2;column-gap:18px}.ck .panel{break-inside:avoid;margin-bottom:18px}
 .ck ul{list-style:none;margin:0;padding:0}
-.ck li{display:grid;grid-template-columns:1fr 36px;align-items:start;border-bottom:1px solid var(--line)}
+.ck li{border-bottom:1px solid var(--line)}.ck li:last-child{border:0}
 .ck label{display:grid;grid-template-columns:22px 1fr;gap:12px;padding:12px 0;cursor:pointer;font-size:16px;line-height:1.4;overflow-wrap:anywhere}
 .ck input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;accent-color:#111}
 .ck small{display:inline-block;width:100%;color:var(--muted);font-size:14px;margin-top:2px}
 .ck li.done span{color:var(--muted);text-decoration:line-through}
-.ck .x{width:36px;height:36px;margin-top:5px;border:0;background:none;color:#767676;font-size:22px;line-height:1;cursor:pointer;border-radius:50%}.ck .x:hover{background:#f3f3f3;color:#111}
-.ck form{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:16px}
-.ck form input{width:100%;min-width:0;border:1px solid #cfcfcf;border-radius:10px;padding:10px 12px;font:400 16px Manrope,system-ui,sans-serif;color:#111;background:#fff}
-.ck form button{border:1px solid #111;background:#fff;color:#111;border-radius:10px;padding:10px 16px;font:700 14px Manrope,system-ui,sans-serif;cursor:pointer}.ck form button:hover{background:#111;color:#fff}
 
 /* расчёт */
 .calc{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;align-items:start}
@@ -191,8 +187,8 @@ section{padding-top:104px}
 <p class="muted small" style="margin-top:16px">Курс ЦБ на 27.12.2026: 2,41 ₽ за бат. Трансферы — цены Trip.com на 28.12.2026. Отели, трансферы, визы и хранение чемоданов считаем ещё не оплаченными.</p>
 </div></div></section>
 
-<section id="check"><h2>Чеклист</h2><p class="sub">Что сделать до поездки и что взять с собой. Лишнее можно удалить, своё — добавить. Список и галочки сохраняются в этом браузере, на другом устройстве они будут свои.</p>
-<div class="ckh"><b id="ckn" aria-live="polite"></b><button type="button" id="cku"></button></div><div class="ckb"><i id="ckp"></i></div><div class="ck" id="ck"></div></section>
+<section id="check"><h2>Чеклист</h2><p class="sub">Что сделать до поездки и что взять с собой. Галочки сохраняются в этом браузере, на другом устройстве они будут свои.</p>
+<div class="ckh"><b id="ckn" aria-live="polite"></b></div><div class="ckb"><i id="ckp"></i></div><div class="ck" id="ck"></div></section>
 
 <div class="dock"><div class="dv"><div><span>Итог на одного</span><b id="dk"></b></div><div><span>Осталось на одного</span><b id="dr"></b></div></div><a href="#calc">Расчёт</a></div>
 <footer>Для паспорта Беларуси, проверено 27.12.2026: Китай и Малайзия без визы до 30 дней, Таиланд — виза по прилёте до 15 дней, Сингапур — транзит без визы до 96 часов. За неделю до вылета сверьтесь с официальными сайтами.<details><summary>Авторы фотографий</summary><p><a href="https://commons.wikimedia.org/wiki/File:Maya_Bay_enclosed_limestone_cliffs_and_turquoise_water_Ko_Phi_Phi_Le.jpg">Maya Bay enclosed limestone cliffs and turquoise water Ko Ph</a> — Nnthurber, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Maya_Bay,_Koh_Phi_Phi,_Krabi,_Thailand.jpg">Maya Bay, Koh Phi Phi, Krabi, Thailand</a> — Vyacheslav Argenberg, CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Phang_Nga_Bay,_Koh_Tapu,_Thailand.jpg">Phang Nga Bay, Koh Tapu, Thailand</a> — Vyacheslav Argenberg, CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Limestone_karst_landscape_of_Phang_Nga_Bay,_Thailand.jpg">Limestone karst landscape of Phang Nga Bay, Thailand</a> — Vyacheslav Argenberg, CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Kata_beach_morning_2.jpg">Kata beach morning 2</a> — HutheMeow, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Karonbeach_2004.jpg">Karonbeach 2004</a> — , CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Patong_Beach.jpg">Patong Beach</a> — , CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Long-Tail_Boats_on_Patong_Beach_Pukhet.jpg">Long-Tail Boats on Patong Beach Pukhet</a> — Arnaud-Victor Monteux, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Bangla_Walking_Street.jpg">Bangla Walking Street</a> — Christophe95, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Wat_chalong_pagoda.jpg">Wat chalong pagoda</a> — Lerdsuwa, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Phuket_City.jpg">Phuket City</a> — Myinternationalwikipedia, CC0 · <a href="https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg">The Forbidden City - View from Coal Hill</a> — Pixelflake, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg">Temple of Heaven 20160323 01</a> — Shujianyang, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Beijing_hutong_area_3.jpg">Beijing hutong area 3</a> — Geoff McKim, CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Peking_Duck,_2014_(02).jpg">Peking Duck, 2014 (02)</a> — City Foodsters, CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Forbbiden_city_from_Jingshan_Park.jpg">Forbbiden city from Jingshan Park</a> — F3rn4nd0, CC BY 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Marina_Bay_Singapore-3499.jpg">Marina Bay Singapore-3499</a> — Bijay Chaurasia, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Singapore_Skyline_2019-10.jpg">Singapore Skyline 2019-10</a> — Unwicked, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:ArtScience_Museum,_Marina_Bay_Sands,_Singapore.jpg">ArtScience Museum, Marina Bay Sands, Singapore</a> — Basile Morin, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Puente_Helix,_museo_ArtScience_y_hotel_Marina_Bay_Sands,_Marina_Bay,_Singapur,_2023-08-17,_DD_67-69_HDR.jpg">Puente Helix, museo ArtScience y hotel Marina Bay Sands, Mar</a> — Diego Delso, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg">Marina Bay Sands and illuminated polyhedral building Louis V</a> — Basile Morin, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg">Supertree Grove, Gardens by the Bay, Singapore - 20120712-02</a> — Shiny Things., CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:JewelSingaporeVortex1.jpg">JewelSingaporeVortex1</a> — Matteo Morando, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:BTRTM_as_seen_from_Maxwell_MRT_entrance_(2025)_-_img_05.jpg">BTRTM as seen from Maxwell MRT entrance (2025) - img 05</a> — Chainwit., CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Hainanese_chicken_rice_in_Singapore.jpg">Hainanese chicken rice in Singapore</a> — Pauloleong2002, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Kaya_toast_on_a_plate.jpg">Kaya toast on a plate</a> — Pinklily08, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Magnolias_Waterfront_Residences_Iconsiam.jpg">Magnolias Waterfront Residences Iconsiam</a> — This Photo was taken by Supanut Arunoprayote.
@@ -280,19 +276,14 @@ const CK=[["Сделать до поездки",[
 ["vt","Билет на вылет из Таиланда","Показать в Trip.com. 18 января — рейс в Куала-Лумпур, 29 января — рейс домой"],
 ["vh","Бронь отеля","Показать в Trip.com"],
 ["vi","Страховка","Сохранить полис в телефон"],
-["vo","Скриншоты билетов и броней","На случай, если в аэропорту не будет интернета. Билет Сингапур → Бангкок могут спросить и на вылете из Куала-Лумпура"]],4]];
-CK.forEach((g,i)=>g[2]??=i);CK.splice(1,0,CK.pop());
-let ckS={add:[],del:[]};try{const v=JSON.parse(LS.get('ck'));if(v&&Array.isArray(v.add)&&Array.isArray(v.del))ckS=v}catch{}
-const ckSave=()=>LS.set('ck',JSON.stringify(ckS));
-$('ck').innerHTML=CK.map((g,i)=>`<div class="panel"><h3>${g[0]}</h3><ul id="ck${i}"></ul><form data-g="${g[2]}"><input type="text" maxlength="200" placeholder="Добавить пункт" aria-label="Новый пункт: ${g[0]}"><button>Добавить</button></form></div>`).join('');
+["vo","Скриншоты билетов и броней","На случай, если в аэропорту не будет интернета. Билет Сингапур → Бангкок могут спросить и на вылете из Куала-Лумпура"]]]];
+CK.splice(1,0,CK.pop());
+$('ck').innerHTML=CK.map((g,i)=>`<div class="panel"><h3>${g[0]}</h3><ul id="ck${i}"></ul></div>`).join('');
 function ckDraw(){let n=0,d=0;
- CK.forEach((g,i)=>{$('ck'+i).innerHTML=[...g[1],...ckS.add.filter(a=>a.g===g[2]).map(a=>[a.id,esc(a.t),''])].filter(x=>!ckS.del.includes(x[0])).map(x=>{const on=LS.get('d_'+x[0])==='1';n++;d+=on;
-  return `<li class="${on?'done':''}"><label><input type="checkbox" data-c="${x[0]}"${on?' checked':''}><span>${x[1]}${x[2]?`<small>${x[2]}</small>`:''}</span></label><button type="button" class="x" data-x="${x[0]}" aria-label="Удалить: ${x[1]}" title="Удалить">×</button></li>`}).join('')});
- $('ckn').textContent=`Готово ${d} из ${n}`;$('ckp').style.width=(n?d/n*100:0)+'%';$('cku').style.display=ckS.del.length?'':'none';$('cku').textContent='Вернуть удалённое ('+ckS.del.length+')'}
+ CK.forEach((g,i)=>{$('ck'+i).innerHTML=g[1].map(x=>{const on=LS.get('d_'+x[0])==='1';n++;d+=on;
+  return `<li class="${on?'done':''}"><label><input type="checkbox" data-c="${x[0]}"${on?' checked':''}><span>${x[1]}${x[2]?`<small>${x[2]}</small>`:''}</span></label></li>`}).join('')});
+ $('ckn').textContent=`Готово ${d} из ${n}`;$('ckp').style.width=(n?d/n*100:0)+'%';}
 $('ck').addEventListener('change',e=>{const k=e.target.dataset.c;if(!k)return;const on=e.target.checked;LS.set('d_'+k,on?1:0);const t=$('d_'+k);if(t)t.checked=on;ckDraw();document.querySelector(`[data-c="${k}"]`).focus()});
-$('ck').addEventListener('click',e=>{const b=e.target.closest('.x');if(!b)return;ckS.del.push(b.dataset.x);ckSave();ckDraw();$('cku').focus({preventScroll:true})});
-$('ck').addEventListener('submit',e=>{e.preventDefault();const f=e.target.querySelector('input'),t=f.value.trim();if(!t)return;ckS.add.push({id:'u'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),g:+e.target.dataset.g,t});ckSave();f.value='';ckDraw()});
-$('cku').onclick=()=>{ckS.del=[];ckSave();ckDraw()};
 ckDraw();
 </script>
 </body></html>
